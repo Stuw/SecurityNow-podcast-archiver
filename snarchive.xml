@@ -13,8 +13,8 @@ This work is licensed under a Creative Commons License - Attribution-NonCommerci
 <ttl>720</ttl>
 <sy:updatePeriod>weekly</sy:updatePeriod>
 <sy:updateFrequency>1</sy:updateFrequency>
-<lastBuildDate>Fri, 27 Nov 2026 10:43:58 +0000</lastBuildDate>
-<pubDate>Fri, 27 Nov 2026 10:43:58 +0000</pubDate>
+<lastBuildDate>Fri, 04 Dec 2026 13:40:55 +0000</lastBuildDate>
+<pubDate>Fri, 04 Dec 2026 13:40:55 +0000</pubDate>
 <category>Technology</category>
 <category>Security</category>
 <image>
@@ -50,6 +50,25 @@ Steve Gibson, Leo Laporte, security, spyware, malware, hacking, cyber crime, enc
 <itunes:category text="Technology">
 <itunes:category text="Software How-To"/>
 </itunes:category>
+<item>
+<title>SN 1107: Did AI Crack Quantum Crypto?</title>
+<pubDate>01 Dec 2026</pubDate>
+<comments>http://twit.tv/sn/1107</comments>
+<itunes:author>TWiT</itunes:author>
+<author>leo@twit.tv (Leo Laporte)</author>
+<category>Technology</category>
+<category>Security</category>
+<description>• 1Password suffers an employee triggered breach. • Linux's Network File System has an RCE vulnerability. • EDR vendors (and Defender) move out of Windows' kernel. • A listener asks about whether or not there's a port 0. • The distinction between “Super” and “Artificial” Intelligence. • Is there a new reason to consider "three dumb routers". • Does Cloudflare have a moral obligation to block content. • A listener's Supply Chain Guardian work gets noticed. • How CA's DROP privacy program protects user information. • Listeners were able to customize their TVs. • One listener managed to unbrick his home's heater. • What's all this about AI cracking security encryption.</description>
+<guid isPermaLink="false">http://www.podtrac.com/pts/redirect.mp3/cdn.twit.tv/audio/sn/sn1107/sn1107.mp3</guid>
+<itunes:explicit>no</itunes:explicit>
+<itunes:duration>2:28:00</itunes:duration>
+<link>http://cdn.twit.tv/audio/sn/sn1107/sn1107.mp3</link>
+<enclosure url="http://cdn.twit.tv/audio/sn/sn1107/sn1107.mp3" length="0" type="audio/mpeg"/>
+<media:content url="http://cdn.twit.tv/audio/sn/sn1107/sn1107.mp3" fileSize="0" type="audio/mpeg" medium="audio">
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<media:rating scheme="urn:v-chip">tv-g</media:rating>
+</media:content>
+</item>
 <item>
 <title>SN 1106: ARTEX</title>
 <pubDate>24 Nov 2026</pubDate>
