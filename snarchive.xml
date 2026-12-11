@@ -13,8 +13,8 @@ This work is licensed under a Creative Commons License - Attribution-NonCommerci
 <ttl>720</ttl>
 <sy:updatePeriod>weekly</sy:updatePeriod>
 <sy:updateFrequency>1</sy:updateFrequency>
-<lastBuildDate>Fri, 04 Dec 2026 13:40:55 +0000</lastBuildDate>
-<pubDate>Fri, 04 Dec 2026 13:40:55 +0000</pubDate>
+<lastBuildDate>Fri, 11 Dec 2026 17:56:19 +0000</lastBuildDate>
+<pubDate>Fri, 11 Dec 2026 17:56:19 +0000</pubDate>
 <category>Technology</category>
 <category>Security</category>
 <image>
@@ -50,6 +50,25 @@ Steve Gibson, Leo Laporte, security, spyware, malware, hacking, cyber crime, enc
 <itunes:category text="Technology">
 <itunes:category text="Software How-To"/>
 </itunes:category>
+<item>
+<title>SN 1108: P-256: An Obituary</title>
+<pubDate>08 Dec 2026</pubDate>
+<comments>http://twit.tv/sn/1108</comments>
+<itunes:author>TWiT</itunes:author>
+<author>leo@twit.tv (Leo Laporte)</author>
+<category>Technology</category>
+<category>Security</category>
+<description>• The world has been rocked by maneuverings, loose lips, egos, U.S. government agencies, and the general mishandling of a secret that was too important to keep and also too important to reveal. The result has been a godawful mess that appears to have finally settled and passed. This week we will fully analyze and immortalize exactly what transpired. • We have a few interesting pieces of listener feedback to share, after which • We share a brilliantly written obituary to recognize the passing of a beloved workhorse cryptographic algorithm that gave us 29 years of faithful service.</description>
+<guid isPermaLink="false">http://www.podtrac.com/pts/redirect.mp3/cdn.twit.tv/audio/sn/sn1108/sn1108.mp3</guid>
+<itunes:explicit>no</itunes:explicit>
+<itunes:duration>0:1:00</itunes:duration>
+<link>http://cdn.twit.tv/audio/sn/sn1108/sn1108.mp3</link>
+<enclosure url="http://cdn.twit.tv/audio/sn/sn1108/sn1108.mp3" length="0" type="audio/mpeg"/>
+<media:content url="http://cdn.twit.tv/audio/sn/sn1108/sn1108.mp3" fileSize="0" type="audio/mpeg" medium="audio">
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<media:rating scheme="urn:v-chip">tv-g</media:rating>
+</media:content>
+</item>
 <item>
 <title>SN 1107: Did AI Crack Quantum Crypto?</title>
 <pubDate>01 Dec 2026</pubDate>
