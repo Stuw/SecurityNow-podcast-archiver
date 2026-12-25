@@ -13,8 +13,8 @@ This work is licensed under a Creative Commons License - Attribution-NonCommerci
 <ttl>720</ttl>
 <sy:updatePeriod>weekly</sy:updatePeriod>
 <sy:updateFrequency>1</sy:updateFrequency>
-<lastBuildDate>Fri, 18 Dec 2026 07:59:15 +0000</lastBuildDate>
-<pubDate>Fri, 18 Dec 2026 07:59:15 +0000</pubDate>
+<lastBuildDate>Fri, 25 Dec 2026 08:51:18 +0000</lastBuildDate>
+<pubDate>Fri, 25 Dec 2026 08:51:18 +0000</pubDate>
 <category>Technology</category>
 <category>Security</category>
 <image>
@@ -50,6 +50,25 @@ Steve Gibson, Leo Laporte, security, spyware, malware, hacking, cyber crime, enc
 <itunes:category text="Technology">
 <itunes:category text="Software How-To"/>
 </itunes:category>
+<item>
+<title>SN 1110: Gemini Titanium</title>
+<pubDate>22 Dec 2026</pubDate>
+<comments>http://twit.tv/sn/1110</comments>
+<itunes:author>TWiT</itunes:author>
+<author>leo@twit.tv (Leo Laporte)</author>
+<category>Technology</category>
+<category>Security</category>
+<description>• The NemesIIS nightmare - one week later. • German agency uses a malware backdoor to alert victims. • An editorial suggests that the worst is yet to come. • A low-entropy cryptocurrency wallet bites its users. • A very bad Cisco CVSS 10.0 in their VPN. • Many WiFi routers have a vulnerable Mediatek driver. • UK AI agency says Kimi K3.1 Pro caught up with Mythos 5. • More PHP troubles and time to update all PHP again. • DNS filtering feedback, AI table hacking, the last binary SN episode. • Google releases Gemini Titanium, leapfrogs the pack.</description>
+<guid isPermaLink="false">http://www.podtrac.com/pts/redirect.mp3/cdn.twit.tv/audio/sn/sn1110/sn1110.mp3</guid>
+<itunes:explicit>no</itunes:explicit>
+<itunes:duration>2:26:00</itunes:duration>
+<link>http://cdn.twit.tv/audio/sn/sn1110/sn1110.mp3</link>
+<enclosure url="http://cdn.twit.tv/audio/sn/sn1110/sn1110.mp3" length="0" type="audio/mpeg"/>
+<media:content url="http://cdn.twit.tv/audio/sn/sn1110/sn1110.mp3" fileSize="0" type="audio/mpeg" medium="audio">
+<media:rating scheme="urn:simple">nonadult</media:rating>
+<media:rating scheme="urn:v-chip">tv-g</media:rating>
+</media:content>
+</item>
 <item>
 <title>SN 1109: Content Control via DNS</title>
 <pubDate>15 Dec 2026</pubDate>
